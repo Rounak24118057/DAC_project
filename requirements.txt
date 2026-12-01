@@ -1,0 +1,13 @@
+numpy
+pandas
+opencv-python-headless
+scikit-learn
+matplotlib
+tqdm
+pillow
+# Method A (U-Net) and the YOLO baseline
+torch
+torchvision
+albumentations
+ultralytics
+jupyter
